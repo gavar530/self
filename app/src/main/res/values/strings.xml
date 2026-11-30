@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jayra</string>
+    <string name="app_tagline">100% Offline • Private Personal Tracker</string>
+    <string name="notif_listener_label">Jayra Local Notification Counter</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_activity">Activity</string>
+    <string name="nav_analytics">Analytics</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home Screen -->
+    <string name="home_greeting">Welcome back</string>
+    <string name="home_offline_badge">Offline &amp; Encrypted</string>
+    <string name="home_wellness_score">Daily Balance Score</string>
+    <string name="home_steps">Steps</string>
+    <string name="home_calories">Calories</string>
+    <string name="home_active_min">Active Min</string>
+    <string name="home_distance">Distance</string>
+    <string name="home_screen_time">Screen Time</string>
+    <string name="home_unlocks">Unlocks</string>
+    <string name="home_water">Water Intake</string>
+    <string name="home_sleep">Sleep</string>
+    <string name="home_focus">Focus Time</string>
+    <string name="home_quick_actions">Quick Log</string>
+    <string name="home_add_water">+250 ml Water</string>
+    <string name="home_log_sleep">Log Sleep</string>
+    <string name="home_start_focus">Deep Work</string>
+    <string name="home_habits_tasks">Today\'s Habits &amp; Tasks</string>
+    <string name="home_add_habit">Add Habit / Task</string>
+
+    <!-- Activity & GPS Tracking -->
+    <string name="activity_title">Activity &amp; Journey</string>
+    <string name="activity_walking">Walking</string>
+    <string name="activity_running">Running</string>
+    <string name="activity_cycling">Cycling</string>
+    <string name="activity_journey">Journey</string>
+    <string name="activity_start_session">Start Session</string>
+    <string name="activity_stop_session">Stop &amp; Save</string>
+    <string name="activity_gps_opt_in">Session-only GPS (Battery Friendly)</string>
+    <string name="activity_speed">Speed</string>
+    <string name="activity_avg_pace">Avg Pace</string>
+    <string name="activity_max_speed">Max Speed</string>
+    <string name="activity_places_visited">Places Visited (Opt-in)</string>
+    <string name="activity_add_place">Check-in Place</string>
+    <string name="activity_focus_section">Focus &amp; Productivity</string>
+    <string name="activity_deep_work">Deep Work</string>
+    <string name="activity_study">Study</string>
+    <string name="activity_reading">Reading</string>
+    <string name="activity_distractions">Distractions</string>
+    <string name="activity_log_distraction">+1 Distraction</string>
+    <string name="activity_routine_section">Daily Routine &amp; Health</string>
+    <string name="activity_working_hours">Working Hours</string>
+    <string name="activity_weight_bmi">Weight &amp; BMI Calculator</string>
+    <string name="activity_weight_kg">Weight (kg)</string>
+    <string name="activity_height_cm">Height (cm)</string>
+    <string name="activity_calculate_bmi">Save Weight &amp; BMI</string>
+
+    <!-- Analytics Screen -->
+    <string name="analytics_title">Analytics &amp; Insights</string>
+    <string name="analytics_daily">Daily</string>
+    <string name="analytics_weekly">Weekly</string>
+    <string name="analytics_monthly">Monthly</string>
+    <string name="analytics_fitness_trends">Health &amp; Fitness Trends</string>
+    <string name="analytics_digital_wellbeing">Phone &amp; App Usage</string>
+    <string name="analytics_grant_usage">Grant Usage Access</string>
+    <string name="analytics_notif_count">Notifications Today</string>
+    <string name="analytics_screen_events">Screen On/Off &amp; Unlocks</string>
+    <string name="analytics_sleep_report">Sleep &amp; Consistency</string>
+    <string name="analytics_productivity">Productivity Score</string>
+    <string name="analytics_device_battery">Battery &amp; Device Stats</string>
+    <string name="analytics_battery_health">Battery Health</string>
+    <string name="analytics_temperature">Device Temp</string>
+    <string name="analytics_storage">Storage Used</string>
+    <string name="analytics_network">Network Data</string>
+    <string name="analytics_charging_sessions">Charging Sessions</string>
+
+    <!-- History Screen -->
+    <string name="history_title">History &amp; Logs</string>
+    <string name="history_all">All</string>
+    <string name="history_routes">Routes</string>
+    <string name="history_sleep">Sleep</string>
+    <string name="history_focus">Focus</string>
+    <string name="history_apps">Apps</string>
+    <string name="history_empty">No records saved yet. Your offline logs will appear here.</string>
+
+    <!-- Settings & Security -->
+    <string name="settings_title">Settings &amp; Privacy</string>
+    <string name="settings_language">App Language</string>
+    <string name="settings_lang_en">English</string>
+    <string name="settings_lang_hi">हिन्दी (Hindi)</string>
+    <string name="settings_security">App Lock &amp; Security</string>
+    <string name="settings_enable_lock">Enable App Lock (PIN / Biometric)</string>
+    <string name="settings_set_pin">Set / Change 4-Digit PIN</string>
+    <string name="settings_biometric">Use Biometric Unlock</string>
+    <string name="settings_permissions">Permissions &amp; Sensors</string>
+    <string name="settings_usage_perm">App Usage Access</string>
+    <string name="settings_notif_perm">Notification Counter Access</string>
+    <string name="settings_backup_section">Local Backup &amp; Export</string>
+    <string name="settings_export_json">Export Full JSON Backup</string>
+    <string name="settings_export_csv">Export CSV Report</string>
+    <string name="settings_restore_json">Restore from JSON Backup</string>
+    <string name="settings_danger_zone">Data Control</string>
+    <string name="settings_delete_all">Delete All Local Data</string>
+    <string name="settings_delete_confirm">This permanently erases all local Jayra data from your encrypted database. Continue?</string>
+    <string name="settings_privacy_promise">100% Offline • Encrypted SQLCipher DB • Zero Ads • Zero Analytics • Open Source</string>
+
+    <!-- Lock Screen & Common -->
+    <string name="lock_title">Unlock Jayra</string>
+    <string name="lock_subtitle">Your data is encrypted locally on this device</string>
+    <string name="lock_enter_pin">Enter 4-Digit PIN</string>
+    <string name="lock_wrong_pin">Incorrect PIN. Try again.</string>
+    <string name="lock_use_biometric">Unlock with Biometrics</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_add">Add</string>
+</resources>
