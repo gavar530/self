@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stylized J + wellness pulse mark -->
+    <path
+        android:fillColor="#F4FBF8"
+        android:pathData="M62,28 L62,64 C62,74 55,80 45,80 C37,80 31,75 30,68 L38,66 C39,70 41,72 45,72 C50,72 54,69 54,64 L54,28 Z" />
+    <path
+        android:fillColor="#A7F3D0"
+        android:pathData="M68,36 C74,36 78,40 78,46 C78,52 74,56 68,56 C66,56 64,55 64,53 L64,39 C64,37 66,36 68,36 Z" />
+</vector>

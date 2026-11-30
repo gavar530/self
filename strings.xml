@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">जयरा (Jayra)</string>
+    <string name="app_tagline">100% ऑफ़लाइन • सुरक्षित पर्सनल ट्रैकर</string>
+    <string name="notif_listener_label">जयरा लोकल नोटिफिकेशन काउंटर</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">होम</string>
+    <string name="nav_activity">एक्टिविटी</string>
+    <string name="nav_analytics">एनालिटिक्स</string>
+    <string name="nav_history">इतिहास</string>
+    <string name="nav_settings">सेटिंग्स</string>
+
+    <!-- Home Screen -->
+    <string name="home_greeting">वापसी पर स्वागत है</string>
+    <string name="home_offline_badge">ऑफ़लाइन और एन्क्रिप्टेड</string>
+    <string name="home_wellness_score">दैनिक बैलेंस स्कोर</string>
+    <string name="home_steps">कदम</string>
+    <string name="home_calories">कैलोरी</string>
+    <string name="home_active_min">सक्रिय मिनट</string>
+    <string name="home_distance">दूरी</string>
+    <string name="home_screen_time">स्क्रीन टाइम</string>
+    <string name="home_unlocks">अनलॉक</string>
+    <string name="home_water">पानी का सेवन</string>
+    <string name="home_sleep">नींद</string>
+    <string name="home_focus">फ़ोकस समय</string>
+    <string name="home_quick_actions">त्वरित लॉग</string>
+    <string name="home_add_water">+250 मि.ली. पानी</string>
+    <string name="home_log_sleep">नींद दर्ज करें</string>
+    <string name="home_start_focus">डीप वर्क</string>
+    <string name="home_habits_tasks">आज की आदतें और कार्य</string>
+    <string name="home_add_habit">आदत / कार्य जोड़ें</string>
+
+    <!-- Activity & GPS Tracking -->
+    <string name="activity_title">एक्टिविटी और यात्रा</string>
+    <string name="activity_walking">टहलना</string>
+    <string name="activity_running">दौड़ना</string>
+    <string name="activity_cycling">साइकिलिंग</string>
+    <string name="activity_journey">यात्रा</string>
+    <string name="activity_start_session">सत्र शुरू करें</string>
+    <string name="activity_stop_session">रोकें और सहेजें</string>
+    <string name="activity_gps_opt_in">केवल सत्र के दौरान GPS (बैटरी सुरक्षित)</string>
+    <string name="activity_speed">गति</string>
+    <string name="activity_avg_pace">औसत पेस</string>
+    <string name="activity_max_speed">अधिकतम गति</string>
+    <string name="activity_places_visited">देखे गए स्थान (वैकल्पिक)</string>
+    <string name="activity_add_place">स्थान चेक-इन</string>
+    <string name="activity_focus_section">फ़ोकस और उत्पादकता</string>
+    <string name="activity_deep_work">डीप वर्क</string>
+    <string name="activity_study">अध्ययन</string>
+    <string name="activity_reading">पठन</string>
+    <string name="activity_distractions">विचलन</string>
+    <string name="activity_log_distraction">+1 विचलन</string>
+    <string name="activity_routine_section">दैनिक दिनचर्या और स्वास्थ्य</string>
+    <string name="activity_working_hours">कार्य घंटे</string>
+    <string name="activity_weight_bmi">वज़न और BMI कैलकुलेटर</string>
+    <string name="activity_weight_kg">वज़न (किग्रा)</string>
+    <string name="activity_height_cm">ऊँचाई (सेमी)</string>
+    <string name="activity_calculate_bmi">वज़न और BMI सहेजें</string>
+
+    <!-- Analytics Screen -->
+    <string name="analytics_title">एनालिटिक्स और रिपोर्ट</string>
+    <string name="analytics_daily">दैनिक</string>
+    <string name="analytics_weekly">साप्ताहिक</string>
+    <string name="analytics_monthly">मासिक</string>
+    <string name="analytics_fitness_trends">स्वास्थ्य और फ़िटनेस रुझान</string>
+    <string name="analytics_digital_wellbeing">फ़ोन और ऐप उपयोग</string>
+    <string name="analytics_grant_usage">उपयोग अनुमति दें</string>
+    <string name="analytics_notif_count">आज के नोटिफिकेशन</string>
+    <string name="analytics_screen_events">स्क्रीन ऑन/ऑफ़ और अनलॉक</string>
+    <string name="analytics_sleep_report">नींद और निरंतरता रिपोर्ट</string>
+    <string name="analytics_productivity">उत्पादकता स्कोर</string>
+    <string name="analytics_device_battery">बैटरी और डिवाइस आंकड़े</string>
+    <string name="analytics_battery_health">बैटरी स्वास्थ्य</string>
+    <string name="analytics_temperature">डिवाइस तापमान</string>
+    <string name="analytics_storage">स्टोरेज उपयोग</string>
+    <string name="analytics_network">नेटवर्क डेटा</string>
+    <string name="analytics_charging_sessions">चार्जिंग सत्र</string>
+
+    <!-- History Screen -->
+    <string name="history_title">इतिहास और लॉग्स</string>
+    <string name="history_all">सभी</string>
+    <string name="history_routes">रूट्स</string>
+    <string name="history_sleep">नींद</string>
+    <string name="history_focus">फ़ोकस</string>
+    <string name="history_apps">ऐप्स</string>
+    <string name="history_empty">अभी कोई रिकॉर्ड नहीं है। आपके ऑफ़लाइन लॉग यहाँ दिखाई देंगे।</string>
+
+    <!-- Settings & Security -->
+    <string name="settings_title">सेटिंग्स और गोपनीयता</string>
+    <string name="settings_language">ऐप की भाषा</string>
+    <string name="settings_lang_en">English (अंग्रेज़ी)</string>
+    <string name="settings_lang_hi">हिन्दी</string>
+    <string name="settings_security">ऐप लॉक और सुरक्षा</string>
+    <string name="settings_enable_lock">ऐप लॉक चालू करें (PIN / बायोमेट्रिक)</string>
+    <string name="settings_set_pin">4-अंकों का PIN सेट/बदलें</string>
+    <string name="settings_biometric">बायोमेट्रिक अनलॉक का उपयोग करें</string>
+    <string name="settings_permissions">अनुमतियाँ और सेंसर</string>
+    <string name="settings_usage_perm">ऐप उपयोग एक्सेस</string>
+    <string name="settings_notif_perm">नोटिफिकेशन काउंटर एक्सेस</string>
+    <string name="settings_backup_section">लोकल बैकअप और एक्सपोर्ट</string>
+    <string name="settings_export_json">पूरा JSON बैकअप एक्सपोर्ट करें</string>
+    <string name="settings_export_csv">CSV रिपोर्ट एक्सपोर्ट करें</string>
+    <string name="settings_restore_json">JSON बैकअप से रिस्टोर करें</string>
+    <string name="settings_danger_zone">डेटा नियंत्रण</string>
+    <string name="settings_delete_all">सभी लोकल डेटा हटाएँ</string>
+    <string name="settings_delete_confirm">यह आपके एन्क्रिप्टेड डेटाबेस से जयरा का सारा डेटा स्थायी रूप से हटा देगा। क्या आप जारी रखना चाहते हैं?</string>
+    <string name="settings_privacy_promise">100% ऑफ़लाइन • एन्क्रिप्टेड SQLCipher DB • शून्य विज्ञापन • शून्य एनालिटिक्स • ओपन सोर्स</string>
+
+    <!-- Lock Screen & Common -->
+    <string name="lock_title">जयरा अनलॉक करें</string>
+    <string name="lock_subtitle">आपका डेटा इस डिवाइस पर सुरक्षित रूप से एन्क्रिप्टेड है</string>
+    <string name="lock_enter_pin">4-अंकों का PIN दर्ज करें</string>
+    <string name="lock_wrong_pin">गलत PIN। कृपया पुनः प्रयास करें।</string>
+    <string name="lock_use_biometric">बायोमेट्रिक से अनलॉक करें</string>
+    <string name="action_save">सहेजें</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_delete">हटाएँ</string>
+    <string name="action_add">जोड़ें</string>
+</resources>
